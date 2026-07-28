@@ -1,11 +1,12 @@
 {
   "name": "gstack",
-  "version": "1.60.1.0",
+  "version": "1.63.0.0",
   "description": "Garry's Stack — Claude Code skills + fast headless browser. One repo, one install, entire AI engineering workflow.",
   "license": "MIT",
   "type": "module",
   "bin": {
     "browse": "./browse/dist/browse",
+    "gstack-gbrain-sync": "./bin/gstack-gbrain-sync",
     "make-pdf": "./make-pdf/dist/pdf"
   },
   "scripts": {
